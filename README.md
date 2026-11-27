@@ -1,4 +1,5 @@
 # EduTrack – Login
+Username: admin
 
 # EduTrack – Student Management & Analytics System
 
