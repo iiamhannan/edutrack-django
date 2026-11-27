@@ -1,5 +1,6 @@
 # EduTrack – Login
 Username: admin
+Password: admin123
 
 # EduTrack – Student Management & Analytics System
 
