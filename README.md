@@ -1,4 +1,4 @@
-#Login
+# EduTrack – Login
 
 # EduTrack – Student Management & Analytics System
 
